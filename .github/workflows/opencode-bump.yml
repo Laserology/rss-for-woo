@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   opencode:
-    uses: Laserology/wp-plugin-workflows/.github/workflows/opencode-bump-shared.yml@v1
+    uses: Laserology/wp-plugin-workflows/.github/workflows/opencode-bump-shared.yml@v1.1.0
     with:
       target: ${{ github.event.inputs.target || '' }}
       plugin-paths: |
